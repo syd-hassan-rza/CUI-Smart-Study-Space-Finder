@@ -1,0 +1,9 @@
+# Compiled binaries
+*.exe
+*.o
+*.out
+
+# Editor / IDE files
+.vscode/
+*.layout
+*.depend
