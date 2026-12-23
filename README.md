@@ -293,10 +293,3 @@ ID    Code          Cap   Proj   WB    Morning        Midday         Afternoon
 309   PHY-09        120   Yes    Yes   FULL (class)   VACANT         VACANT
 310   PHY-10        120   Yes    No    VACANT         VACANT         VACANT
 ```
-
----
-
-## Viva Preparation Split
-
-- **Member 1 (Syed Hassan Raza — Navigation & Prioritization):** Graph (`adjMatrix`), `loadCampusMap`, Dijkstra's algorithm (`runDijkstra`, `printPath`), and Min Heap (`shiftUp`, `shiftDown`, `insertHeap`, `extractMin`).
-- **Member 2 (Syed Adan Haider — Room Lookup & Booking Management):** Hash Table (`roomId % 10` chaining), Capacity BST (`insertBST`, `searchBST`), Reservation Singly Linked List (`insertReservation`, `removeReservation`), and FIFO Waiting Queue (`enqueue`, `dequeueForRoom`).
