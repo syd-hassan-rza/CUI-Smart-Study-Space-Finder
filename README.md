@@ -24,7 +24,6 @@ Every core data structure and algorithm is **implemented manually from scratch**
 
 - **No Object-Oriented Programming (OOP):** Zero `class` definitions, zero constructors/destructors, zero member functions inside `struct`, zero inheritance, and zero templates.
 - **No Built-in DSA Libraries:** Uses **only** `<iostream>`, `<fstream>`, and `<string>`. Even table column alignment uses a custom 4-line `pad(text, width)` helper instead of `<iomanip>`.
-- **Viva-Friendly Lab Manual Style:** Every structure directly mirrors the CSC211 Lab Manual (`adjMatrix` for Lab 11, `H[]` heap with `heapSize = -1` for Lab 10, `roomId % 10` chaining for Lab 13, `resFirst`/`resLast` pointers for Lab 02, `qFront`/`qRear` FIFO queue for Lab 06, and recursive capacity BST for Lab 07).
 - **External Map Data:** The campus graph is loaded dynamically at runtime from `campus_map.txt` (not hardcoded).
 - **Clean Memory Management:** Every dynamically allocated node (`HashNode`, `BSTNode`, `ReservationNode`, `WaitNode`) is freed via `cleanup()` and `freeBST()` before program exit.
 
